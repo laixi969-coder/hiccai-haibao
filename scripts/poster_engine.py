@@ -1,6 +1,6 @@
 """Standalone 24-family parametric commercial poster engine (zero external project dependencies).
 
-Bundled with hiccai-commercial-poster skill:
+Bundled with hiccai-haibao skill:
   - 10 Full-Bleed Photography Families (65% default weight + automatic quiet-zone saliency)
   - 4 Pinterest Commercial Color-Blocking Families (6 curated high-contrast chromatic palettes)
   - 10 Architectural & Editorial Grid Families (Artlook-evolved + protected-subject fidelity)

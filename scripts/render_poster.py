@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CLI entrypoint for hiccai-commercial-poster: render single posters or multi-family contact sheets."""
+"""CLI entrypoint for hiccai-haibao: render single posters or multi-family contact sheets."""
 
 import argparse
 import json
@@ -83,7 +83,7 @@ def build_contact_sheet(images, dest_path, cols=4, tile_max=540, pad=24):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="hiccai-commercial-poster 24-family commercial poster renderer")
+    parser = argparse.ArgumentParser(description="hiccai-haibao 24-family commercial poster renderer")
     parser.add_argument("--list-families", action="store_true", help="List all 24 layout families and presets")
     parser.add_argument("--photo", help="Path to hero product/scene image (omit for pure typographic poster)")
     parser.add_argument("--brand", default="", help="Brand or store name")
