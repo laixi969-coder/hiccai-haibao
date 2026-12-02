@@ -19,7 +19,8 @@ hiccai-haibao/
 │   ├── commercial-cases.md           # 57 条适用于静态设计的商业课例
 │   ├── layout-families.md            # 24 大商业版式家族全图鉴（10 满幅 + 4 撞色色块 + 10 平面画册）
 │   ├── color-and-blocking.md         # 渲染器的配色、色块与文字对比度
-│   └── social-copy-playbook.md       # 真社交货币文案铁律与四级商业闭环
+│   ├── social-copy-playbook.md       # 真社交货币文案铁律与四级商业闭环
+│   └── editorial-kv.md               # 杂志编辑风与概念 KV 专项指南（按需启用）
 ├── scripts/
 │   ├── poster_engine.py              # 零项目依赖的独立 24 家族参数化排版引擎
 │   └── render_poster.py              # 命令行一键出单图 / 批量联排对比图 CLI
